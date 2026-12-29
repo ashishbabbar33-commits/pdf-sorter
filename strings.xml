@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">PDF Sorter</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="folder_maker">Folder Maker</string>
+    <string name="file_picker">File Picker</string>
+    <string name="subject_detector">Subject Detector</string>
+    <string name="file_organizer">File Organizer</string>
+    <string name="library">Library</string>
+    <string name="search">Search</string>
+    <string name="settings">Settings</string>
+    <string name="pick_pdfs">Pick PDFs</string>
+    <string name="create_folders">Create Folders</string>
+    <string name="sort_pdfs">Sort PDFs</string>
+    <string name="detect_subject">Detect Subject</string>
+    <string name="confirm_sorting">Confirm Sorting</string>
+    <string name="change_subject">Change Subject</string>
+    <string name="undo">Undo</string>
+    <string name="duplicate_found">Duplicate Found</string>
+    <string name="no_pdfs_selected">No PDFs selected</string>
+    <string name="select_parent_folder">Select Parent Folder</string>
+    <string name="scanning">Scanning...</string>
+    <string name="sorting">Sorting...</string>
+    <string name="done">Done</string>
+    <string name="error">Error</string>
+    <string name="custom_subject">Custom Subject</string>
+</resources>
